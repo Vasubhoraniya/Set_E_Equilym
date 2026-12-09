@@ -4,7 +4,7 @@ Pre-call propensity model: will a customer subscribe to a term deposit (`y` = ye
 Educational exercise; not a production credit/marketing system.
 
 ## AI assistance disclosure
-This solution was produced with substantial help from an AI coding assistant (Claude Code),
+This solution was produced with substantial help from an AI coding assistant,
 which generated the code, figures and first draft of this report. The author is responsible for
 reviewing, running and being able to explain every decision below.
 
