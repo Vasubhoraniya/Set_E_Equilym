@@ -1,0 +1,40 @@
+{
+  "selected_model": "random_forest",
+  "threshold": 0.4910646179127831,
+  "numeric_features": [
+    "age",
+    "campaign",
+    "pdays",
+    "previous",
+    "emp.var.rate",
+    "cons.price.idx",
+    "cons.conf.idx",
+    "euribor3m",
+    "nr.employed"
+  ],
+  "categorical_features": [
+    "job",
+    "marital",
+    "education",
+    "default",
+    "housing",
+    "loan",
+    "contact",
+    "month",
+    "day_of_week",
+    "poutcome"
+  ],
+  "excluded_features": [
+    "duration"
+  ],
+  "test_metrics": {
+    "threshold": 0.491,
+    "accuracy": 0.8822815533980582,
+    "precision_yes": 0.46534653465346537,
+    "recall_yes": 0.5222222222222223,
+    "f1_yes": 0.49214659685863876,
+    "contacted": 101.0,
+    "tp": 47.0
+  },
+  "test_average_precision": 0.44337903704490533
+}
